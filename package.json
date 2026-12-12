@@ -11,7 +11,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "build:static": "vite build && node scripts/prerender.mjs"
   },
   "overrides": {
     "rolldown": "1.2.1",
